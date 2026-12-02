@@ -67,7 +67,7 @@ La forza nominale presume dadi equi e indipendenti. Il filtro diagnostico non ce
 
 Il porting include branding Bitvero e integra driver/build SeedSigner; la sua proposta non implica approvazione ufficiale da parte di quei progetti.
 
-Questa integrazione aggiunge solo la cartella raspberry/. I launcher e i documenti della distribuzione originale restano quelli upstream. Le [release binarie del fork](https://github.com/ilbitcoiner/SeedGen/releases) riportano il commit sorgente e gli asset di verifica associati a ciascuna immagine.
+Questa integrazione aggiunge solo la cartella raspberry/. I launcher e i documenti della distribuzione originale restano quelli upstream. Le [release binarie di questo repository](https://github.com/SatoSats/SeedGen/releases) riportano il commit sorgente e gli asset di verifica associati a ciascuna immagine.
 
 ### Modello operativo del Pi
 
